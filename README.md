@@ -514,6 +514,7 @@ Solving leetcode problems
 | [0836-rectangle-overlap](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/1140-stone-game-ii) |
+| [1201-ugly-number-iii](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/1201-ugly-number-iii) |
 | [1344-angle-between-hands-of-a-clock](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/1344-angle-between-hands-of-a-clock) |
 | [1352-product-of-the-last-k-numbers](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/1352-product-of-the-last-k-numbers) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/1401-circle-and-rectangle-overlapping) |
@@ -609,6 +610,7 @@ Solving leetcode problems
 ## Binary Search
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1782-count-pairs-of-nodes](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/1782-count-pairs-of-nodes) |
@@ -816,6 +818,7 @@ Solving leetcode problems
 ## Number Theory
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/1201-ugly-number-iii) |
 | [1799-maximize-score-after-n-operations](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/1799-maximize-score-after-n-operations) |
 | [1808-maximize-number-of-nice-divisors](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/1808-maximize-number-of-nice-divisors) |
 | [1952-three-divisors](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/1952-three-divisors) |
@@ -903,6 +906,7 @@ Solving leetcode problems
 ## Combinatorics
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/1201-ugly-number-iii) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [1830-minimum-number-of-operations-to-make-string-sorted](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/1830-minimum-number-of-operations-to-make-string-sorted) |
@@ -1212,4 +1216,20 @@ Solving leetcode problems
 |  |
 | ------- |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
