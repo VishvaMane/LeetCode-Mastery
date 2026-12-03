@@ -645,6 +645,7 @@ Solving leetcode problems
 ## Graph Theory
 |  |
 | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1782-count-pairs-of-nodes](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/1782-count-pairs-of-nodes) |
 | [1786-number-of-restricted-paths-from-first-to-last-node](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/1786-number-of-restricted-paths-from-first-to-last-node) |
 | [1791-find-center-of-star-graph](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/1791-find-center-of-star-graph) |
@@ -712,6 +713,7 @@ Solving leetcode problems
 ## Topological Sort
 |  |
 | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1786-number-of-restricted-paths-from-first-to-last-node](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/1786-number-of-restricted-paths-from-first-to-last-node) |
 | [1857-largest-color-value-in-a-directed-graph](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/1857-largest-color-value-in-a-directed-graph) |
 | [1916-count-ways-to-build-rooms-in-an-ant-colony](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/1916-count-ways-to-build-rooms-in-an-ant-colony) |
@@ -1033,6 +1035,7 @@ Solving leetcode problems
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/1202-smallest-string-with-swaps) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/1267-count-servers-that-communicate) |
 | [1905-count-sub-islands](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/1905-count-sub-islands) |
@@ -1055,6 +1058,7 @@ Solving leetcode problems
 | [0301-remove-invalid-parentheses](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/0301-remove-invalid-parentheses) |
 | [1096-brace-expansion-ii](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/1202-smallest-string-with-swaps) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/1267-count-servers-that-communicate) |
 | [1905-count-sub-islands](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/1905-count-sub-islands) |
@@ -1239,4 +1243,8 @@ Solving leetcode problems
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/1201-ugly-number-iii) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 <!---LeetCode Topics End-->
