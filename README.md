@@ -268,6 +268,7 @@ Solving leetcode problems
 | [3501-maximize-active-section-with-trade-ii](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/3501-maximize-active-section-with-trade-ii) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/3518-smallest-palindromic-rearrangement-ii) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3614-process-string-with-special-operations-ii](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/3614-process-string-with-special-operations-ii) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
@@ -796,6 +797,7 @@ Solving leetcode problems
 | [1944-number-of-visible-people-in-a-queue](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/1944-number-of-visible-people-in-a-queue) |
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -861,6 +863,7 @@ Solving leetcode problems
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3360-stone-removal-game](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/3498-reverse-degree-of-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3614-process-string-with-special-operations-ii](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/3614-process-string-with-special-operations-ii) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Trie
