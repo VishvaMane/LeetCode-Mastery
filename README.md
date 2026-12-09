@@ -128,6 +128,7 @@ Solving leetcode problems
 | [2213-longest-substring-of-one-repeating-character](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2256-minimum-average-difference](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/2256-minimum-average-difference) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
+| [2301-match-substring-after-replacement](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/2301-match-substring-after-replacement) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2747-count-zero-request-servers](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/2747-count-zero-request-servers) |
@@ -256,6 +257,7 @@ Solving leetcode problems
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2301-match-substring-after-replacement](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/2301-match-substring-after-replacement) |
 | [2409-count-days-spent-together](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/2409-count-days-spent-together) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
@@ -415,6 +417,7 @@ Solving leetcode problems
 | [1942-the-number-of-the-smallest-unoccupied-chair](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/1942-the-number-of-the-smallest-unoccupied-chair) |
 | [1943-describe-the-painting](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/1943-describe-the-painting) |
 | [1948-delete-duplicate-folders-in-system](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/1948-delete-duplicate-folders-in-system) |
+| [2301-match-substring-after-replacement](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/2301-match-substring-after-replacement) |
 | [2747-count-zero-request-servers](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/2747-count-zero-request-servers) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -1272,4 +1275,8 @@ Solving leetcode problems
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/2097-valid-arrangement-of-pairs) |
+## String Matching
+|  |
+| ------- |
+| [2301-match-substring-after-replacement](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/2301-match-substring-after-replacement) |
 <!---LeetCode Topics End-->
