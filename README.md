@@ -6,6 +6,7 @@ Solving leetcode problems
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/0001-two-sum) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0486-predict-the-winner](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/0486-predict-the-winner) |
@@ -402,6 +403,7 @@ Solving leetcode problems
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/0001-two-sum) |
 | [1096-brace-expansion-ii](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/1096-brace-expansion-ii) |
 | [1189-maximum-number-of-balloons](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/1189-maximum-number-of-balloons) |
 | [1202-smallest-string-with-swaps](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/1202-smallest-string-with-swaps) |
