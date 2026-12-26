@@ -185,6 +185,7 @@ Solving leetcode problems
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/3739-count-subarrays-with-majority-element-ii) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/3841-palindromic-path-queries-in-a-tree) |
+| [3842-toggle-light-bulbs](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3875-construct-uniform-parity-array-i](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/3875-construct-uniform-parity-array-i) |
@@ -464,6 +465,7 @@ Solving leetcode problems
 | [3731-find-missing-elements](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/3731-find-missing-elements) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/3737-count-subarrays-with-majority-element-i) |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/3739-count-subarrays-with-majority-element-ii) |
+| [3842-toggle-light-bulbs](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/3842-toggle-light-bulbs) |
 | [3934-smallest-unique-subarray](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/3934-smallest-unique-subarray) |
 ## Greedy
 |  |
@@ -753,6 +755,7 @@ Solving leetcode problems
 | [3727-maximum-alternating-sum-of-squares](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3731-find-missing-elements](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3886-sum-of-sortable-integers](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/3886-sum-of-sortable-integers) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/3947-maximum-number-of-items-from-sale-ii) |
@@ -912,6 +915,7 @@ Solving leetcode problems
 | [3498-reverse-degree-of-a-string](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/3498-reverse-degree-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3614-process-string-with-special-operations-ii](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/3614-process-string-with-special-operations-ii) |
+| [3842-toggle-light-bulbs](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/VishvaMane/LeetCode-Mastery/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Trie
 |  |
