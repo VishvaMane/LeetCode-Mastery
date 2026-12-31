@@ -1,7 +1,4 @@
-from typing import List
-
 class Solution:
-    def findCenter(self, edges: List[List[int]]) -> int:
-        a, b = edges[0]
-        c, d = edges[1]
-        return a if a == c or a == d else b
+    def findCenter(self, edges: list[list[int]]) -> int:
+        u, v = edges[0]
+        return u if u in edges[1] else v
